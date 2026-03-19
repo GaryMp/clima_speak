@@ -1,0 +1,6 @@
+*.nvda-addon
+*.pyc
+__pycache__/
+*.mo
+build/
+.sconsign.dblite

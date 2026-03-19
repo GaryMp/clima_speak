@@ -1,0 +1,29 @@
+{
+	"addonId": "climaspeak",
+	"displayName": "ClimaSpeak",
+	"URL": "",
+	"description": "Add-on to announce weather information.",
+	"sha256": "869ecbb054e4311081e6825ae8fa47dc718380a865ce70a07a7c31554ccbd485",
+	"homepage": "https://github.com/GaryMp/climaspeak",
+	"addonVersionName": "2026.03.19",
+	"addonVersionNumber": {
+		"major": 2026,
+		"minor": 3,
+		"patch": 19
+	},
+	"minNVDAVersion": {
+		"major": 2019,
+		"minor": 3,
+		"patch": 0
+	},
+	"lastTestedVersion": {
+		"major": 2025,
+		"minor": 3,
+		"patch": 0
+	},
+	"channel": "stable",
+	"publisher": "",
+	"sourceURL": "https://github.com/GaryMp/climaspeak",
+	"license": "GPL 2",
+	"licenseURL": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
+}
