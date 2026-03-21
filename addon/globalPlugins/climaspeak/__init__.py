@@ -125,7 +125,7 @@ def parseWeather(data_tuple):
 		return None
 	data, units = data_tuple
 	try:
-		current = data['data']['current_condition'][0]
+		current = data['current_condition'][0]
 		if units == 'metric':
 			temp = current['temp_C']
 			feels = current['FeelsLikeC']

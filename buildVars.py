@@ -9,7 +9,7 @@ addon_info = {
 	"addon_summary": _("ClimaSpeak"),
 	# Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 	"addon_description": _("""Add-on to announce weather information."""),
-	"addon_version": "2026.03.19",
+	"addon_version": "2026.03.20",
 	"addon_author": "Gary Darío Muñoz Peña",
 	"addon_url": "https://github.com/GaryMp/climaspeak",
 	"addon_sourceURL": "https://github.com/GaryMp/climaspeak",
